@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+form{
+    background: rgba(255,255,255,0.15);
+    width: 600px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0px 15px;
+    border: none;
+    outline: none;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+}
+
+
+form input{
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 16px;
+    padding-left: 10px;
+}
+
+form input::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+form button{
+    padding: 12px 35px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg,#ff512f,#dd2476);
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0px 4px 12px rgba(255,81,47,0.4);
+    transition: 0.3s ease;
+}
+
+form button:hover{
+    background: linear-gradient(135deg,#dd2476,#ff512f);
+    transform: translateY(-2px);
+}
+
+form .fa-magnifying-glass{
+    color: #fff;
+    font-size: 18px;
+    margin-right: 10px;
+}
